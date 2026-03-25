@@ -1,0 +1,1 @@
+pyodbc, sqlalchemy, pandas, openpyxl, crewai
